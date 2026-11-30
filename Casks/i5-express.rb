@@ -1,6 +1,6 @@
 cask "i5-express" do
-  version "2.1.0"
-  sha256 "751a73384e152bcef93a02ae714c071fa975356806a12dcb164c889595937b8e"
+  version "2.2.0"
+  sha256 "3c4d039e359082ce2bb3079c9c82942a328b68a92bf81ea0015f58d42f28f652"
 
   url "https://github.com/andrewmacheret/i5-macos-menubar/releases/download/v#{version}/I-5-Express-v#{version}.dmg"
   name "I-5 Express"
