@@ -33,8 +33,8 @@ jobs:
           sha=$(sha256sum app.dmg | cut -d' ' -f1)
           rm app.dmg
           sed -i -E "s/^  version \".*\"$/  version \"$version\"/; s/^  sha256 \".*\"$/  sha256 \"$sha\"/" "$CASK"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Andrew Macheret"
+          git config user.email "andrew.macheret@gmail.com"
           git commit -am "i5-express $version"
           git push
 
@@ -59,8 +59,8 @@ jobs:
           sha=$(curl -fsSL "$url" | sha256sum | cut -d' ' -f1)
           # Two spaces of indent, so the im2a resource's url and sha256 are left alone
           sed -i -E "s|^  url \".*\"$|  url \"$url\"|; s/^  sha256 \".*\"$/  sha256 \"$sha\"/" "$FORMULA"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Andrew Macheret"
+          git config user.email "andrew.macheret@gmail.com"
           git commit -am "ascii-cow $version"
           # The i5-express job may have pushed first
           git pull --rebase
